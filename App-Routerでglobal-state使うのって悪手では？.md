@@ -24,3 +24,6 @@ useContextではchildrenをラップしている
 childrenならokというのが分からんが、内部動作的な話になってきそう…
 
 まーなんか最適化されると書いてあるし使って良いのかな。サーバーコンポーネントがクライアントコンポーネントとして扱われてしまうと言う懸念はなさそう。
+
+useContextとuseReducerの実装は以下を参考に行なった。
+https://react.dev/learn/scaling-up-with-reducer-and-context
